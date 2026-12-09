@@ -7,7 +7,7 @@
   <ItemGroup>
     <PackageVersion Include="coverlet.collector" Version="10.1.1" />
     <PackageVersion Include="Devlead.Console" Version="2026.12.9.1106" />
-    <PackageVersion Include="Devlead.Testing.MockHttp" Version="2026.11.12.1105" />
+    <PackageVersion Include="Devlead.Testing.MockHttp" Version="2026.12.9.1167" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageVersion Include="NUnit" Version="5.0.0" />
     <PackageVersion Include="NUnit.Analyzers" Version="4.15.0" />
